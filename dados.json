@@ -1,0 +1,26 @@
+{
+  "romance": [
+    {
+      "nome": "Binding 13",
+      "autor": "Chloe Walsh"
+    },
+    {
+      "nome": "Imperfeitos",
+      "autor": "Christina Lauren"
+    },
+    {
+      "nome": "Apostando no Amor",
+      "autor": "Lynn Painter"
+    }
+  ],
+  "Fantasia": [
+    {
+      "nome": "Quarta Asa",
+      "autor": "Rebecca Yarros"
+    },
+    {
+      "nome": "Estilhaça-me",
+      "autor": "Tahereh Mafi"
+    }
+  ]
+}
